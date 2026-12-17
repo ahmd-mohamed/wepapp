@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Development Overview</title>
+  <link rel="stylesheet" href="web-development.css" />
+</head>
+<body>
+  <header class="webdev-header">
+    <div class="container">
+      <h1>Web Development</h1>
+      <p>How HTML, CSS, and JavaScript work together to build websites.</p>
+      <a class="back-link" href="ai.html">&larr; AI page</a>
+    </div>
+  </header>
+
+  <main class="container webdev-main">
+    <section class="webdev-card">
+      <h2>What is Web Development?</h2>
+      <p>
+        Web development is the work of building and maintaining websites and web apps. The part
+        people see and use in the browser is called the front end. Some sites also have a back end
+        that runs on a server and handles tasks such as storing data.
+      </p>
+    </section>
+
+    <section class="webdev-card">
+      <h2>Core Technologies</h2>
+      <ul class="webdev-list">
+        <li><strong>HTML:</strong> Defines the content and structure of a page, including headings, links, and buttons.</li>
+        <li><strong>CSS:</strong> Controls how a page looks and lays out its contents on different screen sizes.</li>
+        <li><strong>JavaScript:</strong> Adds behavior, such as changing a tip when someone presses a button.</li>
+      </ul>
+    </section>
+
+    <section class="webdev-card">
+      <h2>How They Work Together</h2>
+      <p>
+        On this page, HTML gives the tip card its heading and button. CSS gives the card its spacing
+        and colors. JavaScript listens for the button press and replaces the tip without reloading
+        the page. Try it below.
+      </p>
+    </section>
+
+    <section class="webdev-card">
+      <h2>Build Your First Page</h2>
+      <p>
+        Start with a heading, a short paragraph, and a link in HTML. Add a stylesheet, then try a small
+        JavaScript interaction. Open the result on a narrow screen and check that you can reach the
+        link and button with the Tab key.
+      </p>
+    </section>
+
+    <section class="webdev-card">
+      <h2>Quick Interactive Check</h2>
+      <p id="webdev-tip-text" aria-live="polite">Tip: Start with HTML and check that the page makes sense before adding styles.</p>
+      <button type="button" id="toggle-webdev-tip" class="webdev-btn" hidden>Switch Tip</button>
+    </section>
+  </main>
+
+  <footer class="webdev-footer">
+    <p>Web Development Page Module | Git &amp; GitHub Team Task</p>
+  </footer>
+  <script src="web-development.js"></script>
+</body>
+</html>
