@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI and Cybersecurity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="ai-security.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <span class="brand">AI and cybersecurity</span>
+      <nav class="topnav" aria-label="Other pages">
+        <a href="ai.html">AI page</a>
+        <a href="cybersecurity.html">Cybersecurity page</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-lead">
+          <h1 class="sr-only">AI and cybersecurity</h1>
+          <p class="intro">
+            AI and cybersecurity depend on each other in three ways, and all three are happening at the
+            same time. Pick one to read.
+          </p>
+
+          <div class="lines" role="tablist" aria-label="Three ways AI and cybersecurity meet">
+            <a class="line" role="tab" id="tab-defend" href="#defend" aria-controls="defend" aria-selected="true" data-tone="defend">AI defends.</a>
+            <a class="line" role="tab" id="tab-attack" href="#attack" aria-controls="attack" aria-selected="false" data-tone="attack">AI attacks.</a>
+            <a class="line" role="tab" id="tab-secure" href="#secure" aria-controls="secure" aria-selected="false" data-tone="secure">AI gets attacked.</a>
+          </div>
+        </div>
+
+        <div class="panels">
+          <article class="panel" id="defend" role="tabpanel" aria-labelledby="tab-defend" data-tone="defend">
+            <h2>A security team gets thousands of alerts a day. AI reads them first.</h2>
+            <dl>
+              <div>
+                <dt>Unusual behavior</dt>
+                <dd>Models learn what normal looks like for each user and device, then flag logins or traffic that break the pattern.</dd>
+              </div>
+              <div>
+                <dt>Phishing filters</dt>
+                <dd>Classifiers score emails and links on wording, sender, and structure before they reach an inbox.</dd>
+              </div>
+              <div>
+                <dt>Malware grouping</dt>
+                <dd>New files are compared by what they do, so unknown variants are caught without a known signature.</dd>
+              </div>
+              <div>
+                <dt>Alert triage</dt>
+                <dd>In a SOC, AI ranks and summarizes alerts so analysts start with the serious ones.</dd>
+              </div>
+              <div>
+                <dt>Patch priority</dt>
+                <dd>Models estimate which flaws attackers are most likely to use, so those get fixed first.</dd>
+              </div>
+            </dl>
+            <p class="example">
+              For instance, a login from a new country at 3 a.m., right after a password reset, gets a
+              high score and triggers a second check.
+            </p>
+          </article>
+
+          <article class="panel" id="attack" role="tabpanel" aria-labelledby="tab-attack" data-tone="attack">
+            <h2>The same tools make attacks cheaper, faster, and harder to spot.</h2>
+            <dl>
+              <div>
+                <dt>Better phishing</dt>
+                <dd>Generated messages have fewer mistakes and can be tailored to each target, in any language.</dd>
+              </div>
+              <div>
+                <dt>Cloned voices and faces</dt>
+                <dd>Deepfakes are used to impersonate a manager or a relative and ask for money or access.</dd>
+              </div>
+              <div>
+                <dt>Fast reconnaissance</dt>
+                <dd>Public information about a company and its staff can be collected and summarized in minutes.</dd>
+              </div>
+              <div>
+                <dt>Many versions of malware</dt>
+                <dd>Small automated changes produce variants that slip past simple detection rules.</dd>
+              </div>
+            </dl>
+            <p class="example">
+              In 2024, an employee at a company in Hong Kong was reported to have transferred about
+              US$25 million after a video call in which the other participants were deepfakes.
+            </p>
+          </article>
+
+          <article class="panel" id="secure" role="tabpanel" aria-labelledby="tab-secure" data-tone="secure">
+            <h2>A model is software, and software can be attacked.</h2>
+            <dl>
+              <div>
+                <dt>Prompt injection</dt>
+                <dd>Hidden instructions in text or on a web page trick a language model into ignoring its rules.</dd>
+              </div>
+              <div>
+                <dt>Data poisoning</dt>
+                <dd>Bad examples added to the training data teach a model the wrong behavior.</dd>
+              </div>
+              <div>
+                <dt>Adversarial inputs</dt>
+                <dd>Tiny, deliberate changes to an image or a file make a model misclassify it.</dd>
+              </div>
+              <div>
+                <dt>Data leakage</dt>
+                <dd>Models can reveal private information they were trained on or were given in a chat.</dd>
+              </div>
+            </dl>
+            <p class="example">
+              For instance, a web page can hide text that tells an AI assistant to send the user's data
+              somewhere else, and the assistant may follow it.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="flow-section">
+      <div class="wrap">
+        <h2 class="section-title">How a team uses both</h2>
+        <p class="section-lead">
+          A common setup keeps the model fast and keeps a person in charge of the final call.
+        </p>
+
+        <ol class="flow">
+          <li class="step">
+            <h3>Collect</h3>
+            <span class="actor actor--machine">System</span>
+            <p>Logs from servers, networks, and accounts are gathered in one place.</p>
+          </li>
+          <li class="step">
+            <h3>Detect</h3>
+            <span class="actor actor--machine">Model</span>
+            <p>Activity that looks unusual gets a score, such as a login from a new country at 3 a.m.</p>
+          </li>
+          <li class="step">
+            <h3>Explain</h3>
+            <span class="actor actor--machine">Model</span>
+            <p>AI summarizes what happened, which accounts are involved, and what usually comes next.</p>
+          </li>
+          <li class="step step--person">
+            <h3>Decide</h3>
+            <span class="actor actor--person">Analyst</span>
+            <p>A person reviews the case and chooses to block, reset, or ignore.</p>
+          </li>
+          <li class="step">
+            <h3>Learn</h3>
+            <span class="actor actor--machine">Model</span>
+            <p>The decision goes back as feedback, so the next round has fewer false alarms.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="limits">
+      <div class="wrap">
+        <h2 class="section-title">Where it goes wrong</h2>
+        <div class="limits-grid">
+          <div>
+            <h3>Missed attacks and false alarms</h3>
+            <p>Models flag harmless activity and sometimes miss real attacks. Both cost time.</p>
+          </div>
+          <div>
+            <h3>Attackers adapt</h3>
+            <p>Once they learn what a detector looks for, they change their behavior to avoid it.</p>
+          </div>
+          <div>
+            <h3>Private data</h3>
+            <p>Training on logs and emails means sensitive information has to be protected as well.</p>
+          </div>
+          <div>
+            <h3>Too much trust</h3>
+            <p>Accepting output without checking it turns a model's mistake into a security incident.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="wrap">
+        <p class="closing-line">Speed from the model. Judgment from the person.</p>
+        <p class="closing-text">
+          AI makes defense faster and attacks easier, and every AI system has to be secured too. The
+          strongest setup pairs both, and protects the models and the data behind them.
+        </p>
+        <p class="closing-links">
+          <a href="ai.html">Read the AI page</a>
+          <a href="cybersecurity.html">Read the Cybersecurity page</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="ai-security.js"></script>
+</body>
+</html>
