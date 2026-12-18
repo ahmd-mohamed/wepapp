@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Forensics Overview</title>
+  <link rel="stylesheet" href="digital-forensics.css" />
+</head>
+<body>
+  <header class="forensics-header">
+    <div class="container">
+      <h1>Digital Forensics</h1>
+      <p>How investigators preserve, examine, and explain digital evidence after an incident.</p>
+      <nav class="page-nav" aria-label="Page navigation">
+        <a class="back-link" href="ai-security.html">&larr; AI and Cybersecurity page</a>
+        <a class="back-link" href="cybersecurity.html">Cybersecurity page &rarr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container forensics-main">
+    <section class="forensics-card">
+      <h2>What is Digital Forensics?</h2>
+      <p>
+        Digital forensics is the process of finding and analyzing evidence on computers, mobile devices,
+        networks, cloud services, and removable media. Investigators preserve the original evidence,
+        document every step, and explain what the results mean.
+      </p>
+    </section>
+
+    <section class="forensics-card">
+      <h2>Investigation Areas</h2>
+      <ul class="forensics-list">
+        <li><strong>Disk Forensics:</strong> Examines files, deleted data, partitions, and system activity on storage devices.</li>
+        <li><strong>Memory Forensics:</strong> Looks at running processes, passwords, encryption keys, and active malware in RAM.</li>
+        <li><strong>Network Forensics:</strong> Reconstructs traffic and communications from packet captures and network logs.</li>
+        <li><strong>Mobile &amp; Cloud Forensics:</strong> Recovers relevant evidence from phones, apps, backups, and cloud accounts.</li>
+      </ul>
+    </section>
+
+    <section class="forensics-card">
+      <h2>The Forensic Process</h2>
+      <ol class="process-list">
+        <li><strong>Identification:</strong> Establish what happened and locate possible sources of evidence.</li>
+        <li><strong>Preservation:</strong> Secure devices and stop evidence from being changed or destroyed.</li>
+        <li><strong>Collection:</strong> Create documented copies using verified tools and methods.</li>
+        <li><strong>Analysis:</strong> Search the copies for artifacts, timelines, and relationships.</li>
+        <li><strong>Reporting:</strong> Present repeatable findings, limitations, and conclusions clearly.</li>
+      </ol>
+    </section>
+
+    <section class="forensics-card">
+      <h2>Evidence Handling</h2>
+      <p>
+        A defensible investigation uses a chain of custody, hash values, write protection, and detailed
+        notes. Each collected item should be traceable from the original source to the final report.
+      </p>
+    </section>
+
+    <section class="forensics-card">
+      <h2>Quick Interactive Check</h2>
+      <p id="forensics-tip-text" aria-live="polite">
+        Tip: Preserve evidence first, investigate the copy, and never work directly on the original source.
+      </p>
+      <button type="button" id="toggle-forensics-tip" class="forensics-btn" hidden>Switch Tip</button>
+    </section>
+  </main>
+
+  <footer class="forensics-footer">
+    <p>Digital Forensics Page Module &mdash; Git &amp; GitHub Team Task</p>
+  </footer>
+  <script src="digital-forensics.js"></script>
+</body>
+</html>
