@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.forensics-header {
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 36px 0;
+  margin-bottom: 28px;
+}
+
+.forensics-header h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.forensics-header p {
+  color: #cbd5e1;
+  margin-bottom: 16px;
+}
+
+.page-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.back-link {
+  display: inline-block;
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.back-link:focus-visible,
+.forensics-btn:focus-visible {
+  outline: 3px solid #7dd3fc;
+  outline-offset: 3px;
+}
+
+.forensics-main {
+  display: grid;
+  gap: 18px;
+}
+
+.forensics-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.forensics-card h2 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+.forensics-list,
+.process-list {
+  padding-left: 20px;
+}
+
+.forensics-list li,
+.process-list li {
+  margin-bottom: 8px;
+}
+
+.forensics-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #0f172a;
+  color: #ffffff;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.forensics-btn:hover {
+  background-color: #1e293b;
+}
+
+.forensics-footer {
+  text-align: center;
+  color: #64748b;
+  font-size: 0.9rem;
+  padding: 28px 0;
+  margin-top: 24px;
+}
+
+@media (max-width: 600px) {
+  .forensics-header {
+    padding: 28px 0;
+  }
+
+  .forensics-header h1 {
+    font-size: 1.75rem;
+  }
+
+  .page-nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Background watermark */
+body::before {
+  content: "TmMaM";
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-30deg);
+  font-size: clamp(4rem, 18vw, 14rem);
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  color: #0f172a;
+  opacity: 0.02;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  z-index: 9999;
+}
